@@ -1,44 +1,26 @@
 {
   "stats": {
-    "minecraft:mined": {
-      "minecraft:short_grass": 1,
-      "minecraft:dirt": 3,
-      "minecraft:oak_log": 5,
-      "minecraft:grass_block": 1,
-      "minecraft:oak_planks": 10,
-      "minecraft:stone": 9
-    },
-    "minecraft:picked_up": {
-      "minecraft:dirt": 4,
-      "minecraft:oak_log": 5,
-      "minecraft:cobblestone": 8,
-      "minecraft:oak_planks": 11,
-      "minecraft:iron_ingot": 3
-    },
-    "minecraft:crafted": {
-      "minecraft:stick": 8,
-      "minecraft:wooden_axe": 1,
-      "minecraft:wooden_pickaxe": 1,
-      "minecraft:oak_planks": 20,
-      "minecraft:crafting_table": 1
-    },
     "minecraft:custom": {
       "minecraft:interact_with_crafting_table": 1,
-      "minecraft:time_since_rest": 4349,
-      "minecraft:walk_one_cm": 7291,
-      "minecraft:leave_game": 2,
+      "minecraft:time_since_rest": 5154,
+      "minecraft:walk_one_cm": 7419,
+      "minecraft:leave_game": 3,
       "minecraft:walk_under_water_one_cm": 25,
       "minecraft:damage_taken": 864,
       "minecraft:damage_dealt": 219,
-      "minecraft:play_time": 6145,
-      "minecraft:jump": 112,
-      "minecraft:time_since_death": 4329,
-      "minecraft:sprint_one_cm": 3655,
+      "minecraft:play_time": 6950,
+      "minecraft:jump": 117,
+      "minecraft:time_since_death": 5134,
+      "minecraft:sprint_one_cm": 3968,
       "minecraft:fall_one_cm": 5046,
-      "minecraft:total_world_time": 6145,
-      "minecraft:fly_one_cm": 12148,
+      "minecraft:total_world_time": 6950,
+      "minecraft:fly_one_cm": 13268,
       "minecraft:walk_on_water_one_cm": 80,
       "minecraft:deaths": 3
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 1,
+      "minecraft:iron_golem": 2
     },
     "minecraft:used": {
       "minecraft:crafting_table": 1,
@@ -47,9 +29,27 @@
       "minecraft:dirt": 3,
       "minecraft:cobblestone": 8
     },
-    "minecraft:killed_by": {
-      "minecraft:player": 1,
-      "minecraft:iron_golem": 2
+    "minecraft:picked_up": {
+      "minecraft:dirt": 4,
+      "minecraft:oak_log": 5,
+      "minecraft:cobblestone": 8,
+      "minecraft:oak_planks": 11,
+      "minecraft:iron_ingot": 3
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 1,
+      "minecraft:dirt": 3,
+      "minecraft:oak_log": 5,
+      "minecraft:grass_block": 1,
+      "minecraft:oak_planks": 10,
+      "minecraft:stone": 9
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 8,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:oak_planks": 20,
+      "minecraft:crafting_table": 1
     }
   },
   "DataVersion": 5023
